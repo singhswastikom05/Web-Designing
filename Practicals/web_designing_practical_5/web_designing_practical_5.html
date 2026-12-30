@@ -6,47 +6,76 @@
     <title>Student Registration Form</title>
 </head>
 <body>
-    <h1 align="center">Student Registration Form</h1>
+
+    <h1 align="center">Student Registration Form</h1> 
     <hr><br>
 
     <form method="post" action="submit.PHP" align="center">
 
-        <div>
+        <div>  
             <label for="Full Name">Full Name :</label>
-            <input type="text" name="Full Name" placeholder="Enter Your Full Name">
+            <input type="text" name="Full Name" placeholder="Enter Your Full Name" required>
         </div>
-    </form>
-</body>
-<br>
-<body>
-    <form method="post" action="submit.PHP" align="center">
+        <br>
         <div>
-            <label for="E-mail">E-mail :</label>
-            <input type="text" name="E-mail" placeholder="Enter Your E-mail">
+            <label for="Email">E-mail :</label>
+            <input type="email" name="Email"placeholder="Enter Your Email Address" required>
         </div>
-    </form>
-</body>
-<br>
-<body>
-    <form method="post" action="submit.PHP" align="center">
+        <br>
         <div>
             <label for="Password">Password :</label>
-            <input type="text" name="Password" placeholder="Enter Password" required>
+            <input type="password" name="Password" placeholder="Enter Password" required>
         </div>
-    </form>
-</body>
-<br>
-<body>
-    <form method="post" action="submit.PHP" align="center">
+        <br>
         <div>
             <label for="Gender">Gender :</label>
-            <input type="radio" name="Gender" placeholder="Male">
-            <label for="Male">Male</label>
-            <input type="radio" name="Gender" placeholder="Female">
-            <label for="Female">Female</label>
-            <input type="radio" name="Gender" placeholder="Other">
-            <label for="Other">Other</label>
+            <input type="radio" name="Gender" value="male" required>Male
+            <input type="radio" name="Gender" value="Female" required>Female
+            <input type="radio" name="Gender" value="Other" required>Other
         </div>
+        <br>
+        <div>
+            <label for="Course">Course :</label>
+            <select name="Course" id="Course" required>
+                <option value="Course">Select Course</option>
+                <option value="BTech">BTech</option>
+                <option value="MTech">MTech</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+                <option value="MBA">MBA</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="Contact No">Contact No :</label>
+            <input type="tel" name="Contact No" placeholder="Enter Phone Number" required>
+        </div>
+        <br>
+        <div>
+            <label for="Address">Address :</label>
+            <br>
+            <textarea name="Address"  rows="4" cols="40"  placeholder="Enter Your Address" id="Address" required></textarea>
+        </div>
+        <br>
+       
+        <div>
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </div>
+
     </form>
+    <hr><br>
+    <footer align="center">
+        &copy; 2025 Student Registration Portal
+    </footer>
+
+    <footer>
+        <p>
+            Name - Swastik Singh<br>
+            Admission no.- 2026B01010115<br>
+            Serial no.- 29<br>
+            Web Design Workshop 1<br>    
+        </p>
+    </footer>
 </body>
 </html>
